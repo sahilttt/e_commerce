@@ -1,0 +1,8 @@
+POST http://localhost:8080/product
+Content-Type: application/json
+
+{
+    "prodName":"",
+    "prodPrice":20000,
+    "prodQty":5
+}
